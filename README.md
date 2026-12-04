@@ -28,6 +28,10 @@ Read a script before you run it, test it on a non-production machine first, and 
 
 The full rules for inputs, output and safety are in [docs/STANDARD.md](docs/STANDARD.md).
 
+## Windows support ticket record
+
+Use the [ticket record and two worked examples](docs/windows-client-repair-ticket-record.md) to capture evidence and verify the fix after a Windows image repair or a recurring Active Directory lockout.
+
 ## Scripts
 
 ### Onboarding & provisioning
